@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vanessa Karina Advocacia | Escolha a versão do site</title>
+  <!-- Página de apresentação das duas propostas. Quando a cliente escolher,
+       publique só a pasta da versão escolhida na raiz do domínio.
+       As duas versões são geradas por _build/vk/build.py. -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="versao-1/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="icon" href="versao-1/favicon.svg" sizes="any" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,600;1,6..96,500&family=Raleway:wght@300;700&family=Work+Sans:wght@400;600&display=swap">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; }
+    body { min-height: 100svh; display: grid; place-items: center; padding: 3rem 1.25rem; background: radial-gradient(50rem 30rem at 20% 0%, #2c2c2f, transparent 70%), #161618; color: #f3ede6; font-family: "Work Sans", system-ui, sans-serif; }
+    main { width: min(100%, 60rem); text-align: center; }
+    .mark { display: block; width: 9rem; height: auto; margin-inline: auto; }
+    h1 { margin-top: 1.25rem; font: 600 clamp(2rem, 5vw, 3.1rem)/1.08 "Bodoni Moda", Didot, serif; font-variation-settings: "opsz" 30; }
+    h1 em { color: #e2c28c; font-weight: 500; }
+    .lead { max-width: 46ch; margin: 1rem auto 0; color: #bdb6ae; line-height: 1.6; }
+    ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: 2.5rem; padding: 0; list-style: none; }
+    a { position: relative; display: flex; flex-direction: column; gap: .6rem; height: 100%; overflow: hidden; padding: 1.75rem; color: inherit; text-align: left; text-decoration: none; transition: transform 250ms cubic-bezier(.23, 1, .32, 1); }
+    a > * { position: relative; }
+    a:focus-visible { outline: 3px solid #e2c28c; outline-offset: 3px; }
+    a:active { transform: scale(.98); }
+    .v1 { border-radius: 2rem 2rem 2rem .5rem; background: #f5eae5; color: #241c1d; }
+    .v1::before { content: ""; position: absolute; top: -3rem; right: -3rem; width: 9rem; height: 9rem; border-radius: 48% 52% 60% 40% / 45% 58% 42% 55%; background: #6e1f2b; opacity: .9; }
+    .v2 { background: #fff; color: #1c1b1d; }
+    .v2::before { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: .5rem; background: #8d1f2e; }
+    .swatches { display: flex; gap: .4rem; }
+    .swatches span { width: 1.4rem; aspect-ratio: 1; box-shadow: inset 0 0 0 1px rgb(0 0 0 / .15); }
+    .v1 .swatches span { border-radius: 50%; }
+    .tag { font-size: .72rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; opacity: .7; }
+    .v1 strong { font: 300 1.7rem/1.15 "Raleway", system-ui, sans-serif; }
+    .v1 strong b { font-weight: 700; color: #6e1f2b; }
+    .v2 strong { font: 600 1.7rem/1.15 "Bodoni Moda", Didot, serif; font-variation-settings: "opsz" 30; }
+    .desc { font-size: .92rem; line-height: 1.55; opacity: .8; }
+    .go { margin-top: auto; padding-top: .6rem; color: #8d1f2e; font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+    @media (hover: hover) and (pointer: fine) { a:hover { transform: translateY(-4px); } }
+    @media (max-width: 40rem) { ul { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { a { transition: none; } a:hover, a:active { transform: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="mark" src="versao-1/assets/monograma-claro.svg" width="384" height="240" alt="">
+    <h1>Vanessa Karina <em>Advocacia</em></h1>
+    <p class="lead">Duas propostas de site para a Dra. Vanessa, com o mesmo conteúdo. Abra cada uma e escolha a que mais combina com o escritório.</p>
+    <ul>
+      <li>
+        <a class="v1" href="versao-1/index.html">
+          <span class="swatches" aria-hidden="true"><span style="background:#f5eae5"></span><span style="background:#6e1f2b"></span><span style="background:#a5803f"></span></span>
+          <span class="tag">Versão 1</span>
+          <strong>Acolhedora e <b>elegante</b></strong>
+          <span class="desc">Blocos rosados com cantos arredondados, fotos em formas orgânicas e em arco, títulos finos com destaque em vinho e mapa com atalhos para o WhatsApp.</span>
+          <span class="go">Ver versão 1 →</span>
+        </a>
+      </li>
+      <li>
+        <a class="v2" href="versao-2/index.html">
+          <span class="swatches" aria-hidden="true"><span style="background:#161618"></span><span style="background:#fff"></span><span style="background:#8d1f2e"></span></span>
+          <span class="tag">Versão 2</span>
+          <strong>Sóbria e marcante</strong>
+          <span class="desc">Faixa escura com o retrato de perfil e título serifado grande, painéis com fotos saindo pela borda, detalhes em vinho e aba fixa para agendar.</span>
+          <span class="go">Ver versão 2 →</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
